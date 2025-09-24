@@ -1,0 +1,23 @@
+Q: How can I reset my password?
+A: You can reset your password by clicking "Forgot Password" on the login page and following the instructions sent to your email.
+
+Q: What is the delivery time for orders?
+A: Orders are typically delivered within 3-5 business days.
+
+Q: How can I contact customer support?
+A: You can contact customer support by emailing support@example.com or calling +1-800-123-4567.
+
+Q: Can I cancel my order after placing it?
+A: Yes, you can cancel your order within 24 hours of placing it.
+
+Q: Do you ship internationally?
+A: Currently, we only ship within the United States.
+
+Q: What is your return policy?
+A: We accept returns within 30 days of purchase. Items must be unused and in original packaging.
+
+Q: Where can I track my order?
+A: You can track your order from the “My Orders” section on your account dashboard.
+
+Q: Do you offer discounts or promo codes?
+A: Yes! Subscribe to our newsletter to receive the latest discounts and offers.
